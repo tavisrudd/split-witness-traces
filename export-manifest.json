@@ -1,0 +1,111 @@
+{
+  "content_sha256": "c63812fb948d6f3efe8ff9649eb02f7b5d6cb798dbcf913b4a1f3d06d364d7af",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 0,
+      "mode": "100644",
+      "path": ".nojekyll",
+      "role": "export-support",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_blob": null
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 176,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9bfd9691289da5217e9d5a1c4f6b1ced9875faf63faa565f771104fa5859237b",
+      "source_blob": "aca07d315cb049bbf8ad229a9f87fa77334254aa"
+    },
+    {
+      "bytes": 506,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "1d5cccad81afb025a8bcbbbd04a24a0dc6444397e55b4d9f8e47ae514da86f14",
+      "source_blob": null
+    },
+    {
+      "bytes": 1921,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c16c7337ffc89bcf5b2e6ae247fde0b3013637912caf4cc3493f9af15c4b2854",
+      "source_blob": "0a5b746614b42798f59502caba56bdddc700d470"
+    },
+    {
+      "bytes": 1136,
+      "mode": "100644",
+      "path": "build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "5e1fdbfc438831f307cf214a5e25916896c57ef77d90e4c375cf741201f9e938",
+      "source_blob": "038b8af42fddab0a53ebba09cd574cffbdac11e3"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 2629,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
+      "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
+    },
+    {
+      "bytes": 272482,
+      "mode": "100644",
+      "path": "main.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "a684cd9f0ef2054bb2445f11f28ed802b3ff299959a7702140bcda3dbd27628e",
+      "source_blob": "92f5d66862f0afad1c353b8fdf6130c2530d8099"
+    },
+    {
+      "bytes": 21686,
+      "mode": "100644",
+      "path": "main.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "2d24c2b3182061cb3efc20e0e9628ce9101c5ea91af5ebc7d9d5ee190e9e84c5",
+      "source_blob": "3eebe8f7e9aa5bda848545cc41a78f3a94ce5a2a"
+    }
+  ],
+  "github": "tavisrudd/split-witness-traces",
+  "main_sources": [
+    "main.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "split-witness-traces",
+  "schema_version": 1
+}

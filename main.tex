@@ -1,0 +1,494 @@
+\pdftrailerid{}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\documentclass[11pt]{article}
+\usepackage[a4paper,hmargin=24mm,vmargin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Split Cubics and the Zeros of Symmetric Powers},
+ pdfauthor={Tavis Rudd},pdfsubject={Prime sums from a cubic pencil}}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sym}{\mathrm{Sym}}
+\newcommand{\ST}{\mathrm{ST}}
+\newcommand{\Li}{\mathrm{Li}}
+\newcommand{\ord}{\mathrm{ord}}
+\title{Split Cubics and the Zeros of Symmetric Powers}
+\author{Tavis Rudd}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that the number of members of a fixed cubic pencil
+with three distinct projective roots over each prime field determines the
+rightmost extent of the zeros of every odd symmetric power of an
+associated elliptic curve. We use the growth of the positive part
+of a triangular prime sum. If the zeros of the completed function
+lie on the critical line, the normalized sum tends to the central
+order minus \(7/2\). Ramified fibres account for three units of
+this shift and prime squares for the remaining half.
+\end{abstract}
+
+\section{One count per prime}
+
+For each prime \(p\ne 2,17\), how many members of the pencil
+\begin{equation}\label{eq:pencil}
+ u(Y^3+X^2Y)+v(XY^2+2X^3),\qquad [u:v]\in\mathbf P^1(\F_p),
+\end{equation}
+have three distinct roots in \(\mathbf P^1(\F_p)\)?
+Write \(N(p)\) for this number. Each such member gives a split
+witness in the cubic-pencil description of Reed--Solomon cosets.
+We ask what one can learn from the numbers \(N(p)\) as \(p\) varies.
+
+Put \(P_0=1,\ P_1=x,\ P_{m+1}=xP_m-P_{m-1}\).
+For \(T>0\) define \(w_T(t)=(T-|t-T|)_+\), where \(y_+=\max(y,0)\).
+Our statistic is
+\begin{equation}\label{eq:raw}
+ S_m(T)=-\sum_{p\ne 2,17}w_T(\log p)\frac{\log p}{\sqrt p}\,
+ P_m\left(\frac{p+1-6N(p)}{\sqrt p}\right).
+\end{equation}
+Only primes below \(e^{2T}\) occur. The factor six counts
+root orderings. Two distinct roots determine the third.
+The closure of the off-diagonal locus of ordered root pairs
+contains the diagonal pair at each double root. Its Jacobian is the elliptic curve
+\[
+ E=\operatorname{Jac}\bigl(y^2=-8x^4-23x^2-16\bigr),
+\]
+where we take the smooth projective model.
+
+Fix a positive odd integer \(m\). Centre the completed \(L\)-function
+of \(\Sym^m E\) by writing \(s=(m+1)/2+z\) in arithmetic
+normalization. Write \(\Lambda_m(z)\) for this completion and set
+\[
+ r_m=\ord_{z=0}\Lambda_m(z),\qquad
+ B_m=\sup\bigl(\{0\}\cup\{\Re z:\Lambda_m(z)=0\}\bigr).
+\]
+Thus \(B_m=0\) means that all zeros lie on the critical line.
+
+\begin{theorem}\label{thm:split}
+For every positive odd \(m\),
+\[
+ \limsup_{T\to\infty}\frac{\log(1+S_m(T)_+)}{T}=2B_m.
+\]
+All zeros lie on the critical line if and only if \(S_m(T)\) has
+a polynomial upper bound for all large real \(T\), or equivalently if and only if
+\(S_m(T)/T^2\) has a finite limit. That limit is \(r_m-7/2\).
+\end{theorem}
+
+Already for \(m=1\) the statistic uses \(p+1-6N(p)\) in place of
+the elliptic trace. The difference is bounded at every prime,
+yet it contributes \(-3T^2+o(T^2)\) to the sum. For larger odd
+\(m\) the error depends on the trace itself. We compute its mean
+by passing to the field of one ramification point. The remaining
+shift comes from the prime squares in the logarithmic derivative.
+
+The triangle \(w_T\) is the convolution of two copies of \(\mathbf 1_{[0,T]}\).
+Its sum over prime powers is a second difference \(H(2T)-2H(T)+H(0)\).
+This removes a linear term in the explicit formula. In the converse,
+the dilation moves poles far enough to the right to prevent
+cancellation. Their residues allow us to use just an upper bound
+even in the presence of a real zero off the critical line.
+
+\paragraph{Related work.}
+Kaipa and Pradhan \cite[Proposition 4.5 and Theorem 5.1]{KP}
+give two incidence identities whose combination relates splitting on
+a generic line of binary cubics to a genus-one point count. Kazalicki and Naskr\k{e}cki \cite[Theorem 1.7 and Proposition 4.1]{KN}
+use the residual fibre square and count diagonal orbits in their
+study of second moments for cubic pencils of elliptic curves.
+The cubic-pencil description in \cite[\S7, Proposition 7.6]{GRS} gives the coding
+interpretation and the exact split-witness count. We derive the local count below, including the
+ramified fibres.
+
+For the elliptic trace, Kim and Murty \cite[Corollary 7]{KM}
+show that existence of the limit of
+\((\log X)^{-1}\sum_{p<X}a_p\log(p)/p\) implies the Riemann
+hypothesis for the elliptic curve and gives the value
+\(-r_1+1/2\). The dependence of prime bias on central order and
+the square map also appears in the conditional character formula of
+Fit\'e and Guitart \cite[Proposition 3.1]{FG} and the limiting
+distributions of Devin \cite[Theorem 2.1]{Devin}.
+Bober \cite[\S2.1]{Bober} uses a linear ramp on prime powers
+to recover elliptic analytic rank under the critical-line hypothesis.
+Suzuki \cite[Theorems 1.1 and 4.1]{Suzuki} relates eventual sign
+of a screw function to the critical line under a restriction on
+real zeros. For the Riemann zeta function, Suzuki
+\cite[Theorem 11.1]{SuzukiZeta} characterizes zero-free half-planes
+by eventual positivity of a function depending on the half-plane.
+Here the growth rate of a single dilation difference gives the boundary. Our treatment of the second primitive follows the
+elliptic rectangle calculation in \cite[Lemma 11.13]{OpenAI}.
+We use no critical-line assertion from that manuscript.
+
+\section{The six orderings and the ramified fibres}
+
+The coefficient convention behind \eqref{eq:pencil} pairs
+coefficients without binomial multipliers. For the redundancy-five
+syndrome \((1,0,-2,0,2)\), a cubic
+\(\sum_{i=0}^3 b_i X^{3-i}Y^i\) belongs to the witness pencil
+when the coefficient vectors of its multiples by \(X,Y\) are
+orthogonal to the syndrome. This says \(b_0=2b_2,\ b_1=b_3\),
+giving exactly \eqref{eq:pencil}. For \(p\ge5\), take the full projective
+line as evaluation set, with parity-check columns
+\((X^4,X^3Y,X^2Y^2,XY^3,Y^4)^t\). Three distinct roots give possible
+error locations. Their columns are independent by Vandermonde, and
+the two multiples span the space of quartics vanishing there. Thus
+the two constraints say precisely that the syndrome lies in the span
+of these columns. For \(p=3\) we use only the geometric count.
+
+\begin{lemma}\label{lem:count}
+The curve \(E\) has no complex multiplication and has good reduction
+at each \(p\ne2,17\). Write
+\(d_p=\#\{x\in\F_p:x^4+5x^2+2=0\}\). Then
+\[
+ a_p=p+1-\#E(\F_p)=p+1-6N(p)-3d_p.
+\]
+\end{lemma}
+\begin{proof}
+The two generators have no common root. On the chart \(x=Y/X\)
+the member through a point is therefore specified, up to a projective
+change of coordinate, by \(f(x)=(x^3+x)/(x^2+2)\).
+The equation \(f(x)=f(y)\), after cross multiplication and removal
+of the diagonal, becomes
+\[
+ (x^2+2)y^2+xy+2x^2+2=0.
+\]
+As a binary quadratic in the second variable its coefficients never
+vanish together, including at \(x=\infty\), where they are \(1,0,2\).
+Its discriminant is \(-8x^4-23x^2-16\).
+The discriminant of this quartic is \(16\cdot128\cdot17^2\).
+Thus the residual curve in \(\mathbf P^1\times\mathbf P^1\) is a
+smooth double cover with four simple branch points. It has genus
+one and Jacobian \(E\) in every indicated characteristic.
+Over the finite field the Hasse bound gives a point, so both curves
+have the same count.
+
+For the double cover with quartic \(ax^4+bx^2+c\), the Legendre
+formula gives
+\[
+ j=\frac{256(12ac+b^2)^3}{16ac(b^2-4ac)^2}.
+\]
+Indeed for roots \(\pm r,\pm s\) use the cross ratio
+\((r-s)^2/(r+s)^2\). Here \(12ac+b^2=2065\) is prime to 17,
+so \(v_{17}(j)=-2\). A CM \(j\)-invariant is integral.
+
+The derivative of \(f\) has numerator \(x^4+5x^2+2\), with four
+simple zeros. The zeros of the denominator and \(x=\infty\)
+have local degree one for \(f\). Each ramification index is two,
+and no two ramification points have the same image by degree.
+A rational ramified fibre has a rational double root and a rational
+simple root, since Frobenius preserves their multiplicities.
+It contributes the two orders of these roots and the diagonal pair
+at the double root. Each unramified split fibre contributes six
+ordered pairs, while every other fibre contributes none.
+\end{proof}
+
+\section{Restoring the missing terms}
+
+Put \(x_p=a_p/\sqrt p=2\cos\theta_p\) and define
+\[
+ J_m(T)=-\sum_{p\ne2,17}\sum_{j\ge1}
+ w_T(j\log p)\frac{\log p}{p^{j/2}}P_m(2\cos(j\theta_p)).
+\]
+The recurrence gives \(P_m(2\cos\theta)=\sum_{i=0}^m
+ e^{\mathrm i(m-2i)\theta}\), the unitary symmetric-power trace.
+The argument of \(P_m\) in \eqref{eq:raw} is \(x_p+3d_p/\sqrt p\).
+
+\begin{proposition}\label{prop:shift}
+For fixed positive odd \(m\), unconditionally,
+\[
+ S_m(T)-J_m(T)=-\tfrac72 T^2+o(T^2).
+\]
+\end{proposition}
+\begin{proof}
+We need two averages for the Sato--Tate measure
+\(d\mu(x)=\sqrt{4-x^2}\,dx/(2\pi)\) on \([-2,2]\).
+For continuous \(h\), the unweighted prime mean of \(h(x_p)\)
+is \(\int h\,d\mu\) by \cite[Corollary 8.9]{BLGHT}.
+In fact
+\begin{equation}\label{eq:branch}
+ \sum_{\substack{p\le X\\p\ne2,17}} d_p h(x_p)
+  =\Li(X)\int h\,d\mu+o(\Li(X)).
+\end{equation}
+To see this, write \(F=\Q(\sqrt{17})\), \(u=(-5+\sqrt{17})/2\)
+and \(M=F(\sqrt u)\). Both real conjugates of \(u\) are negative,
+so \(M\) is a quartic CM field. The element \(\sqrt u\) generates it
+and has minimal polynomial \(x^4+5x^2+2\). Away from 2 and 17 the
+polynomial discriminant is a unit. Hence \(d_p\) counts the degree-one
+primes over \(p\) in \(M\), each with normalized trace \(x_p\).
+There are \(O(\sqrt X)\) higher-degree prime ideals of norm at most
+\(X\). Apply the prime ideal theorem and Sato--Tate over \(M\)
+\cite[Corollary 7.1.14]{ACC} to \(E_M\), still without complex
+multiplication. This proves \eqref{eq:branch} without any independence
+assumption on the ramification and the traces.
+
+For odd \(m\), \(P_m(2\cos\theta)=2\sum_{\ell}\cos(\ell\theta)\)
+over positive odd \(\ell\le m\). With \(d\mu=(2/\pi)\sin^2\theta\,d\theta\)
+we obtain
+\begin{equation}\label{eq:means}
+ \int P_m'(x)\,d\mu=1,\qquad \int P_m(x^2-2)\,d\mu=-1.
+\end{equation}
+In the first integral the summands after differentiation are
+\(\ell\sin(\ell\theta)/\sin\theta\). Orthogonality leaves only
+\(\ell=1\). In the second replace \(\theta\) by \(2\theta\)
+in the cosine sum and use \(2\sin^2\theta=1-\cos(2\theta)\).
+
+If bounded \(c_p\) have prime mean \(c\), partial summation gives
+\(\sum_{\log p\le y}c_p(\log p)/p=cy+o(y)\).
+For fixed \(k>0\), integrating against the triangle gives
+\begin{equation}\label{eq:area}
+ \sum_p w_T(k\log p)c_p\frac{\log p}{p}
+       =\frac{c}{k}T^2+o(T^2).
+\end{equation}
+Indeed on \([0,2T/k]\) the accumulated error is uniformly \(o(T)\)
+and the total variation of the weight is \(2T\).
+
+At the first power, Taylor expansion gives the contribution to
+\(S_m-J_m\) as
+\[
+ -3\sum_{p\ne2,17} w_T(\log p)d_p P_m'(x_p)\frac{\log p}{p}
+ +O_m(1).
+\]
+The arguments lie in a fixed compact interval since \(d_p\le4\).
+The remainder is bounded by a constant times
+\(\sum_p(\log p)^2p^{-3/2}\), using \(w_T(t)\le t\) for \(t\ge0\).
+Equations \eqref{eq:branch}--\eqref{eq:area} give the term
+\(-3T^2+o(T^2)\). At the second power, subtracting \(J_m\)
+introduces a plus sign. The second mean in \eqref{eq:means}
+and \(k=2\) in \eqref{eq:area} give \(-T^2/2+o(T^2)\).
+The remaining powers cost \(O_m(1)\) since
+\(\sum_p\sum_{j\ge3}j(\log p)^2p^{-j/2}<\infty\).
+\end{proof}
+
+\section{The one-sided growth test}
+
+The analytic argument here applies to any non-CM elliptic curve
+over \(\Q\). Constants may depend on this fixed curve.
+In this generality omit its bad primes from the good-prime sum.
+Put \(h=(m+1)/2\) and
+\(L(z)=L(\Sym^m E,h+z)\). We recall the analytic inputs.
+Modularity gives the cuspidal representation for \(m=1\).
+For \(m>1\), Newton and Thorne \cite[Theorem A]{NT} give the
+cuspidal symmetric power, with the continuation for elliptic curves
+in their Corollary B. In unitary normalization the representation
+is self-dual because the original two-dimensional parameter has
+trivial determinant. Its standard completion
+is entire of order one and satisfies
+\[
+ \Lambda_m(z)=G(z)L(z),\qquad
+ G(z)=C A^z\prod_{a=1}^h\Gamma(a+z),\qquad
+ \Lambda_m(-z)=\pm\Lambda_m(z)
+\]
+for positive \(A,C\). We use the Godement--Jacquet theorem in the form of
+\cite[Theorem 9.1]{GJ} and the factors in \cite[\S\S3 and 4.2]{MW}.
+In particular, boundedness in fixed vertical strips, Stirling's
+formula and reflection give order at most one. Indeed the Euler
+product is bounded on \(\Re z\ge1\), where the gamma factors
+give growth at most \(\exp(O_m(|z|\log(2+|z|)))\), and the
+positive real ray gives order one. For \(\Re z>1/2\) the logarithmic derivative is
+\[
+ D(z)=\frac{L'(z)}{L(z)}
+ =-\sum_{p,j\ge1}(\log p)p^{-j/2}b_m(p^j)e^{-zj\log p},
+\]
+where \(b_m(p^j)\) is the sum of the \(j\)-th powers of the
+unitarily normalized local roots. At a good prime this is
+\(P_m(2\cos(j\theta_p))\). At bad primes the corresponding
+absolute value is at most \(m+1\): potential good reduction
+restricts the unitary parameters to inertia invariants, and for
+potential multiplicative reduction the surviving normalized
+root, if present, has modulus \(p^{-m/2}\).
+In particular \(0\le B_m\le1/2\).
+
+\subsection{A difference of two dilations}
+
+Write \(J(T)\) for the sum defining \(J_m(T)\) with all primes
+included and \(b_m(p^j)\) as above. For a fixed finite set \(S\) of omitted primes
+\(J(T)-J_m(T)=O_{m,E,S}(1)\), since \(w_T(j\log p)\le j\log p\).
+Let
+\[
+ H(x)=-\sum_{p,j\ge1}(\log p)p^{-j/2}b_m(p^j)(x-j\log p)_+
+ \qquad (x\ge0).
+\]
+For \(t\ge0\) the identity
+\(w_T(t)=(2T-t)_+-2(T-t)_+\) gives \(J(T)=H(2T)-2H(T)\).
+The Laplace transforms, initially in their half-planes of absolute
+convergence, are
+\begin{align}
+ \int_0^\infty e^{-zx}H(x)\,dx
+   &=D(z)/z^2 &&(\Re z>1/2),\label{eq:primitive}\\
+ \int_0^\infty e^{-zT}J(T)\,dT
+   &=\frac{2}{z^2}\bigl(D(z/2)-D(z)\bigr)
+        &&(\Re z>1).\label{eq:dilation}
+\end{align}
+
+\begin{lemma}\label{lem:primitive}
+For \(x\ge0\) and \(g=G'/G\),
+\[
+ H(x)=\tfrac12 r_m x^2-g(0)x+O_m(e^{B_m x}).
+\]
+\end{lemma}
+\begin{proof}
+Pair the nonzero zeros of the completion as \(\lambda,-\lambda\),
+retaining multiplicity, and sum over one representative per pair.
+Hadamard factorization gives
+\[
+ \frac{\Lambda_m'}{\Lambda_m}(z)
+   =\frac{r_m}{z}+\sum_{\{\pm\lambda\}}\frac{2z}{z^2-\lambda^2}.
+\]
+The logarithmic derivative is odd by reflection, so the constant
+term in the paired expansion vanishes. Also
+\[
+ g(z)-g(0)=\sum_{a=1}^h\sum_{n\ge0}
+ \left(\frac1{n+a}-\frac1{n+a+z}\right).
+\]
+After division by \(z^2\), the two series contribute to \(H(x)\)
+the respective terms
+\[
+ \sum_{\{\pm\lambda\}}\frac{2(\cosh(\lambda x)-1)}{\lambda^2},
+ \qquad
+ -\sum_{a=1}^h\sum_{n\ge0}\frac{1-e^{-(n+a)x}}{(n+a)^2}.
+\]
+Indeed \(\sum_{\{\pm\lambda\}}|\lambda|^{-2}<\infty\) by order one,
+and \(|\Re\lambda|\le B_m\) by reflection. Both series converge
+locally uniformly with absolute sums \(O_m(e^{B_m x})\).
+Their transforms may be taken term by term on \(\Re z>1/2\).
+Adding the transforms of \(r_m x^2/2\) and \(-g(0)x\) gives
+\eqref{eq:primitive}, so uniqueness of the Laplace transform proves
+the formula.
+\end{proof}
+
+The linear term cancels in the dilation difference. Thus
+\begin{equation}\label{eq:upper}
+ J(T)=r_m T^2+O_m(e^{2B_m T}).
+\end{equation}
+In particular, on the critical line the error for the full sum
+is bounded independently of \(T\).
+
+\subsection{The converse}
+
+\begin{proof}[Proof of Theorem~\ref{thm:split}]
+By Proposition~\ref{prop:shift}, \(S_m(T)-J(T)=O_m(T^2)\)
+for large \(T\). Thus \eqref{eq:upper} proves the upper bound on the
+growth rate and gives the asserted limit when \(B_m=0\).
+
+Suppose \(B=B_m>0\) and the positive-part rate is less than \(2B\).
+Choose \(a>0\) strictly between the rate and \(2B\).
+The polynomial error and continuity of \(J\) allow us to choose
+\(C_0>0\) so that
+\(M(T)=C_0e^{aT}-J(T)\ge0\) for all \(T\ge0\).
+By \eqref{eq:dilation} its Laplace transform continues
+meromorphically to \(\Re z>0\) as
+\begin{equation}\label{eq:landau}
+ \frac{C_0}{z-a}-\frac{2}{z^2}\bigl(D(z/2)-D(z)\bigr).
+\end{equation}
+For every zero \(\lambda\) of the completion with
+\(2\Re\lambda>\max(B,a)\), this expression has a pole at
+\(2\lambda\). Indeed \(D(z)\) is regular there, and the gamma
+factor has no poles or zeros in the open right half-plane.
+These poles have real parts with supremum \(2B\), whether or
+not a zero attains the supremum.
+
+By \eqref{eq:upper} the integral converges for \(\Re z>2B\).
+Convergence at any real point farther left would give holomorphy
+in a half-plane containing some of the poles, since \(M\ge0\).
+Thus the abscissa of convergence is \(2B\).
+Landau's argument forces a singularity at the real point \(2B\).
+Indeed, otherwise one could expand the transform at a real point
+\(b>2B\) sufficiently close to \(2B\), in powers of \(b-z\),
+with radius greater than \(b-2B\). The coefficients are
+\[
+ \frac1{n!}\int_0^\infty e^{-bT}T^n M(T)\,dT\ge0.
+\]
+Monotone convergence would give a finite Laplace integral at
+some real \(z<2B\).
+
+The only possible singularity of \eqref{eq:landau} at \(2B\)
+comes from a real zero at \(B\), say of multiplicity \(q\).
+Its residue would be \(-4q/(2B)^2\), making the transform
+negative immediately to the right. This contradicts \(M\ge0\)
+and proves the lower bound. An eventual polynomial upper bound
+now forces \(B_m=0\), and a finite normalized limit supplies
+such an upper bound.
+\end{proof}
+
+The two contributions to the shift have different origins.
+If one also counts the \(d_p\) ramification points and subtracts
+\(3d_p\) inside the numerator in \eqref{eq:raw}, the same
+growth test holds and the limit on the critical line is
+\(r_m-1/2\). Restoring prime squares removes the last half.
+The limiting identities alone give no finite cutoff at which
+rounding will recover an integer.
+\section*{AI assistance disclosure}
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{ACC}
+P.~B. Allen et al.,
+\emph{Potential automorphy over CM fields},
+\href{https://people.mpim-bonn.mpg.de/scholze/CMPotAut.pdf}{Ann. of Math. (2)} \textbf{197} (2023), 897--1113.
+\bibitem{BLGHT}
+T.~Barnet-Lamb, D.~Geraghty, M.~Harris and R.~Taylor,
+\emph{A family of Calabi--Yau varieties and potential automorphy II},
+\href{https://virtualmath1.stanford.edu/~rltaylor/cy2fin.pdf}{Publ. Res. Inst. Math. Sci.} \textbf{47} (2011), 29--98.
+\bibitem{Bober}
+J.~W. Bober, \emph{Conditionally bounding analytic ranks of elliptic
+curves}, \href{https://arxiv.org/abs/1112.1503v1}{arXiv:1112.1503v1}.
+\bibitem{Devin}
+L.~Devin, \emph{Chebyshev's bias for analytic \(L\)-functions},
+\href{https://arxiv.org/abs/1706.06394v4}{arXiv:1706.06394v4}.
+\bibitem{FG}
+F.~Fit\'e and X.~Guitart, \emph{On the rank and the convergence rate
+towards the Sato--Tate measure},
+\href{https://arxiv.org/abs/1703.03182v2}{arXiv:1703.03182v2}.
+\bibitem{GJ}
+D.~Goldfeld and H.~Jacquet,
+\href{https://www.math.columbia.edu/~goldfeld/LanglandsBookChapter.pdf}{\emph{Automorphic representations and \(L\)-functions for
+\(\mathrm{GL}(n)\)}}, in \emph{The Genesis of the Langlands Program},
+Cambridge University Press, 2021, 215--274.
+\bibitem{KP}
+K.~Kaipa and P.~Pradhan,
+\emph{Incidence of lines, points and planes in \(PG(3,q)\)
+with respect to the twisted cubic},
+\href{https://arxiv.org/abs/2509.15332v1}{arXiv:2509.15332v1}.
+\bibitem{KN}
+M.~Kazalicki and B.~Naskr\k{e}cki, \emph{Second moments and the bias
+conjecture for the family of cubic pencils},
+\href{https://arxiv.org/abs/2012.11306v3}{arXiv:2012.11306v3}.
+\bibitem{KM}
+S.~Kim and M.~R. Murty, with an appendix by A.~V. Sutherland,
+\emph{From the Birch and Swinnerton-Dyer conjecture to Nagao's conjecture},
+\href{https://arxiv.org/abs/2105.10805v3}{arXiv:2105.10805v3}.
+\bibitem{MW}
+P.~Martin and M.~Watkins, \emph{Symmetric powers of elliptic curve
+\(L\)-functions},
+\href{https://arxiv.org/abs/math/0604095v2}{arXiv:math/0604095v2}.
+\bibitem{NT}
+J.~Newton and J.~A. Thorne, \emph{Symmetric power functoriality
+for holomorphic modular forms, II},
+\href{https://arxiv.org/abs/2009.07180v2}{arXiv:2009.07180v2}.
+\bibitem{OpenAI}
+OpenAI, \emph{The Riemann hypothesis for elliptic curves over
+\(\Q\) and their symmetric powers},
+\href{https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf}{preprint, 19 December 2026}.
+\bibitem{GRS}
+T.~Rudd, \emph{High-Weight Cosets of Generalized and Extended Reed--Solomon
+Codes}, \href{https://doi.org/10.5281/zenodo.21682069}{doi:10.5281/zenodo.21682069}.
+\bibitem{SuzukiZeta}
+M.~Suzuki, \emph{Aspects of the screw function corresponding to the
+Riemann zeta-function},
+\href{https://arxiv.org/abs/2206.03682v4}{arXiv:2206.03682v4}.
+\bibitem{Suzuki}
+M.~Suzuki, \emph{Screw functions of Dirichlet series in the extended
+Selberg class},
+\href{https://arxiv.org/abs/2209.12832v2}{arXiv:2209.12832v2}.
+\end{thebibliography}
+\end{document}
