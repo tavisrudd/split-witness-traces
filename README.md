@@ -1,5 +1,7 @@
 # Split Cubics and the Zeros of Symmetric Powers
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25436129-blue.svg)](https://doi.org/10.5281/zenodo.25436129) · Originally published 2026-12-20 ([10.5281/zenodo.25436130](https://doi.org/10.5281/zenodo.25436130))
+
 Tavis Rudd · December 2026
 
 [Working note (PDF)](https://tavisrudd.github.io/split-witness-traces/main.pdf) · [Source](main.tex)
