@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4710f9a0f779bea063fc9a45c01d676176648dabedf03a945be516031c8900bf",
+  "content_sha256": "66d75ad63e380db4931e40aea25fb32377dbfc4e6c186e9e8fa6294b7493cf2c",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -21,6 +21,15 @@
       "source_blob": null
     },
     {
+      "bytes": 1047,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "514a1c734fa873e036f200550147f01a8989fcb6e4597a5683cab96b7cd6fb65",
+      "source_blob": "ec08e0944bc5952c00dd16f6b186b78a4c96c0eb"
+    },
+    {
       "bytes": 470,
       "mode": "100644",
       "path": "LICENSE",
@@ -39,11 +48,11 @@
       "source_blob": "aca07d315cb049bbf8ad229a9f87fa77334254aa"
     },
     {
-      "bytes": 506,
+      "bytes": 428,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "da5e42c912e6ce5623224e63c6674d448fda928a8fa2b6d42c4bb7dc16f26a34",
+      "sha256": "6d48e87b9a168dbe5f64604dff45aac416693bff68734b39c25c39aa5456931b",
       "source_blob": null
     },
     {

@@ -1,0 +1,23 @@
+{
+  "title": "Split Cubics and the Zeros of Symmetric Powers",
+  "description": "We prove that the number of members of a fixed cubic pencil with three distinct projective roots over each prime field determines the rightmost extent of the zeros of every odd symmetric power of an associated elliptic curve. We use the growth of the positive part of a triangular prime sum. If the zeros of the completed function lie on the critical line, the normalized sum tends to the central order minus 7/2. Ramified fibres account for three units of this shift and prime squares for the remaining half.",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "cubic pencils",
+    "elliptic curves",
+    "symmetric power L-functions",
+    "prime sums",
+    "critical line"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}
